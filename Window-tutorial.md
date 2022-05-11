@@ -1,7 +1,7 @@
 # Window
 This tutorial will show you how to open a window, 
 and use some functionality provided by the tml::Window class. 
-If you want to start drawing graphics, you should see the [Graphics](./Graphics tutorial.md) segment of these tutorials.
+If you want to start drawing graphics, you should see the [Graphics](./Graphics-tutorial.md) segment of these tutorials.
 
 ## Creating a window
 To open a window we need to first include the Window.h header file.
