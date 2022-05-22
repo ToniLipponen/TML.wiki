@@ -124,6 +124,19 @@ else if(windowEvent.type == tml::Event::KeyPressed && windowEvent.key.value == t
 This is for checking if a key was pressed and if the key was escape. 
 If the escape key was pressed, then close the window. Now we can exit the application.
 
+## Monitors
+You can get also get a list of monitors in your system by using the *tml::GetMonitors()* function. 
+You can then set the window fullscreen on any of those monitors.
+
+Example:
+```cpp
+tml::Window window(800, 600, "My fullscreen window");
+std::vector<tml::Monitor> monitors = tml::GetMonitors();
+window.SetFullscreen(true, monitors.at(0));
+```
+
+Here we open a window and set the window fullscreen on the primary monitor. 
+The first element of the monitors vector is always the primary monitor.
 
 ## Multiple window settings
 To provide the window with multiple settings, we are going to have to use the binary or-operator.
